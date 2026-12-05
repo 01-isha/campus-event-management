@@ -1,0 +1,17 @@
+
+# Dependencies
+node_modules/
+
+# Environment files
+.env
+.env.*
+!.env.example
+backend/.env
+frontend/.env
+
+# Build files
+frontend/dist/
+backend/dist/
+
+# Editor files
+.vscode/
